@@ -10,3 +10,4 @@
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: fsay8505-commits
 - GitHub Repo Linki:https://github.com/fsay8505-commits/bpr217-odev2-250053412  
+not: Intellj ıdea ile açıp src klasöründeki Main.java dosyasını çalıştırınız eğerki kodu kullanmak isterseniz.
